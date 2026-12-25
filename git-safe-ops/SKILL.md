@@ -1,4 +1,4 @@
-<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/5232455b-9a6e-4f0e-b2fd-0e860cdf45fa" /><img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/dea89f42-430f-4407-acc2-f721fb498985" />---
+---
 name: git-safe-ops
 description: Safety checklist for dangerous git operations (push, force push, reset --hard, history rewriting, repository deletion, automated commit/push setups) — check before, verify after, and know when to stop.
 ---
